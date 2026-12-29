@@ -1,0 +1,21 @@
+def floor(arr):
+
+    floor_key = {'(': 1,
+                 ')': -1,
+                 '\n': 0}
+
+    return [floor_key[i] for i in arr]
+
+def count(arr):
+    if sum(arr[:-1]) + arr[-1] == -1:
+        return len(arr)-1
+    else:
+        count(arr[-1:])
+        
+
+if __name__ == "__main__":
+    with open("input.txt") as f:
+        sequence = floor(f.read())
+        solution = count(sequence)
+
+    print(solution)
