@@ -1,3 +1,9 @@
+# AOC files
+input.txt
+*.hi
+
+# Emacs files
+*~
 # Prerequisites
 *.d
 
